@@ -1,4 +1,4 @@
-const CACHE = 'chess-fc-6a1a0d9160dd';
+const CACHE = 'chess-fc-e09a4f7b95fa';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', (e) => {
